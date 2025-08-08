@@ -1,0 +1,11 @@
+/home/antoniojose/workspace/UseMqtt/Domain/bin/Debug/net9.0/Domain.deps.json
+/home/antoniojose/workspace/UseMqtt/Domain/bin/Debug/net9.0/Domain.dll
+/home/antoniojose/workspace/UseMqtt/Domain/bin/Debug/net9.0/Domain.pdb
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/Domain.AssemblyInfoInputs.cache
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/Domain.AssemblyInfo.cs
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/Domain.csproj.CoreCompileInputs.cache
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/Domain.dll
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/refint/Domain.dll
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/Domain.pdb
+/home/antoniojose/workspace/UseMqtt/Domain/obj/Debug/net9.0/ref/Domain.dll
